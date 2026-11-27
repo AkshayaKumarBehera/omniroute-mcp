@@ -12,6 +12,14 @@ cp .env.example .env     # then set OMNIROUTE_API_KEY (OmniRoute Dashboard → A
 npm run build
 ```
 
+## Tests
+
+```bash
+npm run build && npm test   # unit tests (node:test, local fake gateway) + MCP smoke test
+```
+
+No OmniRoute instance or API key is needed.
+
 ## CLI
 
 ```bash
