@@ -14,7 +14,7 @@
     "mcp": "node dist/mcp-server.js",
     "typecheck": "tsc --noEmit",
     "test": "npm run test:unit && npm run test:smoke",
-    "test:unit": "node --test test/client.test.mjs",
+    "test:unit": "node --test test/client.test.mjs test/mcp-server.test.mjs",
     "test:smoke": "node test/smoke.mjs"
   },
   "engines": {
