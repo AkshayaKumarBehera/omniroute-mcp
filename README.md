@@ -29,7 +29,9 @@ npm run cli -- embed nebius/Qwen/Qwen3-Embedding-8B "hello world"
 | `similarity` | Rank candidate texts by cosine similarity to a query (semantic search) |
 | `generate_image` | Generate images; returns image content with the correct MIME type |
 
-This project already registers the server in `.mcp.json`. The server reads `OMNIROUTE_API_KEY` from the project's `.env`, so no secret goes in the config. To add it to Claude Code somewhere else:
+This repo registers the server for Claude Code in `.mcp.json`. After cloning, run the setup steps above (`npm install`, `.env`, `npm run build`) and open Claude Code anywhere inside the repo; approve the `omniroute` server when prompted. The config finds the server through `git rev-parse --show-toplevel`, so it works in any clone location on macOS/Linux. The server reads `OMNIROUTE_API_KEY` from the project's `.env`, so no secret goes in the config.
+
+To add it to Claude Code outside this repo:
 
 ```bash
 claude mcp add omniroute -e OMNIROUTE_API_KEY=sk-... -- node /absolute/path/to/dist/mcp-server.js

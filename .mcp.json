@@ -2,11 +2,8 @@
   "mcpServers": {
     "omniroute": {
       "type": "stdio",
-      "command": "node",
-      "args": [
-        "/Users/akshayabehera/Documents/My-Claude-workspace/MyFirstMCPServer/dist/mcp-server.js"
-      ],
-      "env": {}
+      "command": "sh",
+      "args": ["-c", "exec node \"$(git rev-parse --show-toplevel)/dist/mcp-server.js\""]
     }
   }
 }
