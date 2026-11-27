@@ -1,0 +1,29 @@
+{
+  "name": "omniroute-mcp",
+  "version": "0.1.0",
+  "description": "TypeScript client, CLI and MCP server for the OmniRoute AI gateway API",
+  "type": "module",
+  "main": "dist/client.js",
+  "bin": {
+    "omniroute-cli": "dist/cli.js",
+    "omniroute-mcp": "dist/mcp-server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "cli": "node dist/cli.js",
+    "mcp": "node dist/mcp-server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
