@@ -12,7 +12,8 @@
     "build": "tsc",
     "cli": "node dist/cli.js",
     "mcp": "node dist/mcp-server.js",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node test/smoke.mjs"
   },
   "engines": {
     "node": ">=22"

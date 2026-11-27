@@ -1,5 +1,7 @@
 # OmniRoute MCP
 
+[![Build](https://github.com/Infiwares-Pvt-Ltd/omniroute-mcp/actions/workflows/build.yml/badge.svg)](https://github.com/Infiwares-Pvt-Ltd/omniroute-mcp/actions/workflows/build.yml)
+
 A TypeScript client, CLI and **MCP server** for the [OmniRoute](https://github.com/diegosouzapw/OmniRoute) AI gateway. OmniRoute serves an OpenAI-compatible API, by default at `http://localhost:20128/v1`.
 
 ## Setup
