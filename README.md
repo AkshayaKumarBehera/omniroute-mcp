@@ -15,7 +15,7 @@ npm run build
 ## Tests
 
 ```bash
-npm run build && npm test   # client + MCP tool tests (node:test, local fake gateway) + smoke test
+npm run build && npm test   # client, MCP tool and CLI tests (node:test, local fake gateway) + smoke test
 ```
 
 No OmniRoute instance or API key is needed.
