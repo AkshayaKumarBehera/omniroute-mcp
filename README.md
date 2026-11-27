@@ -20,6 +20,12 @@ npm run build && npm test   # client + MCP tool tests (node:test, local fake gat
 
 No OmniRoute instance or API key is needed.
 
+```bash
+npm run coverage            # same tests with c8 coverage; HTML report in coverage/lcov-report/index.html
+```
+
+CI shows a coverage table on each run's summary page and uploads the full report as the `coverage-report` artifact.
+
 ## CLI
 
 ```bash

@@ -1,0 +1,9 @@
+{
+  "all": true,
+  "src": ["dist"],
+  "include": ["src/**/*.ts", "dist/**/*.js"],
+  "exclude-after-remap": true,
+  "exclude": ["test/**", "node_modules/**"],
+  "reporter": ["text", "lcov", "json-summary"],
+  "report-dir": "coverage"
+}

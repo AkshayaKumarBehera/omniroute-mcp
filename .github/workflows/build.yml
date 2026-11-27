@@ -14,6 +14,9 @@ jobs:
       fail-fast: false
       matrix:
         node-version: [22, 24]
+    env:
+      # Collect coverage on one Node version only, so there is a single report per run.
+      COVERAGE: ${{ matrix.node-version == 24 }}
     steps:
       - uses: actions/checkout@v7
 
@@ -24,4 +27,25 @@ jobs:
 
       - run: npm ci
       - run: npm run build
-      - run: npm test
+
+      - name: Test
+        if: env.COVERAGE != 'true'
+        run: npm test
+
+      - name: Test with coverage
+        if: env.COVERAGE == 'true'
+        run: npm run coverage
+
+      - name: Coverage summary
+        if: env.COVERAGE == 'true'
+        run: node scripts/coverage-summary.mjs >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload coverage report
+        if: env.COVERAGE == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: coverage-report
+          path: |
+            coverage/
+            !coverage/tmp/
+          retention-days: 14
