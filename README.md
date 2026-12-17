@@ -88,4 +88,7 @@ These repositories together make up an agentic commerce suite: a commerce platfo
 
 **Akshaya Kumar Behera**, Full Stack and Enterprise Commerce Architect (Java, Angular, SAP Commerce). [GitHub profile](https://github.com/AkshayaKumarBehera)
 
-Copyright © 2026 Akshaya Kumar Behera. All rights reserved.
+## License
+
+Released under the [MIT License](LICENSE). Copyright © 2026 Akshaya Kumar Behera.
+You may use, copy, modify and distribute the code, as long as the copyright and licence notice are kept.
